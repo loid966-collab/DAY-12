@@ -7,18 +7,14 @@
     <meta name="description" content="Personal CV website for Ojekunle Idris showcasing web development skills, bio, goals, and video introduction.">
     <meta name="author" content="Ojekunle Idris">
     <link rel="icon" href="../DAY-12/favicon-96x96.png" type="image/png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header id="top">
-         <h1 id="main-title">OJEKUNLE IDRIS</h1>
-        <p><em>Graphics Designer | Web Developer</em></p>
-    </header>
-
-     <nav aria-label="Main navigation">
+    <nav class="navbar" aria-label="Main navigation">
+        <span class="logo">OJEKUNLE IDRIS</span>
         <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="pages/education.html">Education</a></li>
@@ -26,8 +22,15 @@
         </ul>
     </nav>
 
+    <header id="top">
+        <div>
+            <h1 id="main-title">OJEKUNLE IDRIS</h1>
+            <p><em>Graphics Designer | Web Developer</em></p>
+        </div>
+    </header>
+
     <main>
-         <section id="bio" class="card">
+        <section id="bio" class="card">
             <h2>About Me</h2>
             <figure>
                 <img src="Idris.jpg" alt="Portrait photo of Ojekunle Idris" width="150">
@@ -36,10 +39,10 @@
             <p>Creative and detail-oriented entry-level <strong>Graphic Designer</strong> and <strong>Web Developer</strong> with a strong foundation in visual design and front-end web development. Passionate about building clean user interfaces, memorable brand visuals, and responsive websites. Eager to contribute design and coding skills to a collaborative team while continuing to grow professionally.</p>
         </section>
 
-                 <section id="skills" class="card">
+        <section id="skills" class="card">
             <h2>Technical Skills</h2>
-            <ul>
-                <li><mark>Graphics Design</mark>
+            <ul class="skills-row">
+                <li class="skill-card"><mark>Graphics Design</mark>
                     <ul>
                         <li>Logo Design</li>
                         <li>Brand Identity</li>
@@ -49,7 +52,7 @@
                         <li>Color Theory</li>
                     </ul>
                 </li>
-                <li><mark>Web Development</mark>
+                <li class="skill-card"><mark>Web Development</mark>
                     <ul>
                         <li>HTML5</li>
                         <li>CSS3</li>
@@ -59,7 +62,7 @@
                         <li>Git & Github</li>
                     </ul>
                 </li>
-                <li><mark>Tools</mark>
+                <li class="skill-card"><mark>Tools</mark>
                     <ul>
                         <li>CorelDraw</li>
                         <li>Adobe Photoshop</li>
@@ -76,7 +79,7 @@
             <ul>
                 <li>
                     <strong>Graphic Designer (Internship)</strong>
-                    <p><strong>Mascot Concept</strong> — 2015–2018</p>
+                    <p><strong>Mascot Concept</strong> — 2015-2018</p>
                     <ul>
                         <li>Created visual content for clients.</li>
                         <li>Designed logos and brand materials.</li>
@@ -86,14 +89,14 @@
                 </li>
                 <li>
                     <strong>Graphic Designer (Freelance)</strong>
-                    <p><strong>Self Employed</strong> — 2024–Present</p>
+                    <p><strong>Self Employed</strong> — 2024-Present</p>
                     <ul>
                         <li>Designed flyers, social media banners, and basic logos for businesses and student events.</li>
                     </ul>
                 </li>
                 <li>
                     <strong>Web Developer (Internship)</strong>
-                    <p><strong>TS Academy</strong> — 2026–Present</p>
+                    <p><strong>TS Academy</strong> — 2026-Present</p>
                     <ul>
                         <li>Built and styled responsive web pages from Figma designs using HTML5, CSS3, and JavaScript.</li>
                         <li>Tested websites across mobile phones, tablets, and desktop browsers to fix layout, spacing, and alignment issues.</li>
@@ -107,7 +110,7 @@
 
         <section id="intro-media" class="card">
             <h2>Video Introduction</h2>
-            <video controls width="350" loop>
+            <video controls width="300" loop>
                 <source src="webdev.mp4" type="video/mp4">
                 <source src="webdev.mp4" type="video/ogg">
                 <source src="webdev.mp4" type="video/webm">
